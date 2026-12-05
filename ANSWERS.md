@@ -122,16 +122,3 @@ Why (at most 40 words): Reward correct closures and penalise wrong ones by their
 
 Number: 220500
 Why (at most 40 words): An approximator generalises to similar, unseen states using fewer parameters, but errors can spread between states and training can become unstable or diverge.
-| C03 | |
-| C04 | |
-| C05 | |
-| C06 | |
-| C07 | |
-| C08 | |
-| C09 | |
-| C10 | |
-| C11 | |
-| C12 | |
-| C13 | |
-| C14 | |
-| C15 | |
