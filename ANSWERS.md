@@ -10,7 +10,7 @@ Fingerprint: 13661c41
 
 ## AI-use declaration
 
-I used Claude (Anthropic) as an AI assistant for this assignment. I completed all the calculations in Parts 1 to 3 myself and sent them to Claude to check whether they were correct. Based on the checked calculations, I independently wrote all the written answers, including the decision, the memo and the explanations. Claude was used only to verify the accuracy of my calculations.
+I used Claude (Anthropic) as an AI assistant for this assignment. I completed all the calculations in Parts 1 to 3 myself and sent them to Claude to check whether they were correct. Based on the checked calculations, I independently wrote all the written answers, including the decision, the memo and the explanations. Claude was used only to verify the accuracy of my calculations
 
 ## Part 1: Agent or workflow?
 
